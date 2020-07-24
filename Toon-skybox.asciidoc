@@ -1,7 +1,7 @@
 # Toon skybox 
 
 
-image::Toon skybox[t]
+![Down 2048x2048](https://user-images.githubusercontent.com/52400814/88430423-1ae92e80-ce01-11ea-8727-3148f6e1c100.png)
 
 
 
