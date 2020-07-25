@@ -1,0 +1,21 @@
+
+
+
+# INCOMPLETE
+
+
+
+get more:
+1. download and install gimp(its free),you can continue to the next step while it is installing.
+2. go to https://terrain.party/
+3. go to the desired location .
+4. select size (more than 8 km might be laggy) remember the size you selected.
+5. click the download button .
+6. name the heightmap.
+7.unzip it ,you only want (merged)
+8.open the heightmap with gimp
+9. under file click export as and select raw image data,click export
+10.in unity create an new terrain  and in the terrain settings(cog) set terrain width and length to  the terrain party size ( eg 8km = 8000)
+11. terrain height decides how exaggerated the details are 
+12. after that select import the .data of your heightmap 
+done
