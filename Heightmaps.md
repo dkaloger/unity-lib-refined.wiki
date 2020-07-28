@@ -19,4 +19,4 @@ GET MORE:
 10. in unity create an new terrain (under the 3d section)   and in the terrain settings(cog) set terrain width and length to  the terrain party size ( eg 8km = 8000).
 11. terrain height decides how exaggerated the details are .
 12. after that select import the .data of your heightmap .
-13. remember to paint the terrain using either your textures or from \art\3d\textures\terrain\
+13. remember to paint the terrain using either your textures(https://github.com/dkaloger/unity-lib-refined/wiki/texture-packer) or from \art\3d\textures\terrain\
