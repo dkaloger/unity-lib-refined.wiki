@@ -3,7 +3,8 @@ LOCATION :\art\3d\heightmaps\
 INSTRUCTIONS:
 1. select the map you want and import the .data to unity.
 2. create an new terrain(under the 3d section)  and in the terrain settings(cog) set terrain width and length to  the size on the file name.
-11. terrain height decides how exaggerated the details are .
+3. terrain height decides how exaggerated the details are .
+4. remember to paint the terain using either your textures or from \art\3d\textures\terrain\
 
 GET MORE:
 1. download and install gimp(its free),you can continue to the next step while it is installing.
@@ -18,4 +19,4 @@ GET MORE:
 10. in unity create an new terrain (under the 3d section)   and in the terrain settings(cog) set terrain width and length to  the terrain party size ( eg 8km = 8000).
 11. terrain height decides how exaggerated the details are .
 12. after that select import the .data of your heightmap .
-DONE
+13. remember to paint the terrain using either your textures or from \art\3d\textures\terrain\
