@@ -1,6 +1,6 @@
-MUST HAVE FOR 3D 
+MUST HAVE FOR 3D
 
-USE: creates detail and mask maps . https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@7.1/manual/Mask-Map-and-Detail-Map.html
+USE: creates detail and mask maps for hdrp and terrain . https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@7.1/manual/Mask-Map-and-Detail-Map.html
 
 LOCATION: \useful packages\
 
